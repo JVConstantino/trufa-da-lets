@@ -1,0 +1,8 @@
+node_modules
+dist
+*.log
+.env*
+*.zip
+setup-appwrite.ts
+seed-data.ts
+test-connection.ts
